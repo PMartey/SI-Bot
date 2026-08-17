@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "S.I-Bot: Financial & Insurance Literacy Demo"
+message: "If you use or reference this project, please cite it as below."
+type: software
+authors:
+  - family-names: Martey
+    given-names: Pamela S. D.
+year: 2026
+license: Apache-2.0
+repository-code: "https://github.com/REPLACE_WITH_USERNAME/si-bot"
+url: "https://www.kaggle.com/code/dedemartey/sti-bot-finetuning-gemma"

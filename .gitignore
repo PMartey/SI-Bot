@@ -1,0 +1,33 @@
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+secrets/
+kaggle.json
+
+# Training data, model artifacts, and generated files
+data/
+models/
+checkpoints/
+outputs/
+logs/
+.gradio/
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Operating system and editor files
+.DS_Store
+.vscode/
+.idea/
