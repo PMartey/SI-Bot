@@ -32,7 +32,7 @@ S.I-Bot is a **research demonstration** of a Gemma 2B language model fine-tuned 
 | Fine-tuned model variation | [Kaggle Models: `dedemartey/gemma`](https://www.kaggle.com/models/dedemartey/gemma/) |
 | Fine-tuning notebook | [Kaggle: STI-bot-Finetuning Gemma](https://www.kaggle.com/code/dedemartey/sti-bot-finetuning-gemma) |
 | Deployment source | This repository |
-| Demo |HF Gardio Demo (https://huggingface.co/spaces/Dede29/si-bot). |
+| Demo |[HF Gardio Demo](https://huggingface.co/spaces/Dede29/si-bot). |
 ## What the project demonstrates
 
 The project uses the `gemma_2b_en` base model with KerasNLP/Keras and enables **LoRA with rank 10**. The original fine-tuning notebook uses a 512-token sequence length, batch size 1, up to 30 epochs, and a cosine-decay-restarts learning-rate schedule. It is trained on a question-and-answer format designed for introductory financial and insurance concepts.
